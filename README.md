@@ -24,7 +24,15 @@ frontend-practice/
 ├── responsive-header/
 │   ├── index.html
 │   ├── style.css
-|   ├── script.js
+│   ├── script.js
+│   └── README.md
+│
+├── profile-card/
+│   ├── assets/
+│   │   └── picture.jpg
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
 │   └── README.md
 │
 ├── README.md
@@ -63,6 +71,17 @@ _More challenges and projects will be added as I progress._
     </td>
     <td>Completed</td>
   </tr>
+  <tr>
+  <td>02</td>
+  <td>Profile Card</td>
+  <td>
+    <a href="https://itsrazakhan.github.io/frontend-practice/profile-card/">View Demo</a>
+  </td>
+  <td>
+    <a href="https://github.com/itsrazakhan/frontend-practice/tree/main/profile-card">View Code</a>
+  </td>
+  <td>Completed</td>
+</tr>
 </table>
 
 ## Getting Started

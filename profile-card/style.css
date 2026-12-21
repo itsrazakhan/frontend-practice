@@ -1,0 +1,106 @@
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    sans-serif;
+}
+
+/* Page */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #eef2f7;
+}
+
+/* Profile Card */
+.profile-card {
+  width: 100%;
+  max-width: 340px;
+  min-height: 400px;
+  padding: 28px 24px;
+  border-radius: 18px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+
+  background-color: #53606c;
+  color: #ffffff;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Profile Image */
+.profile-card img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border: 3px solid #8cccf6;
+  border-radius: 50%;
+}
+
+/* Name */
+.name {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Social Links */
+.links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.links a {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #8cccf6;
+  color: #172b3a;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.links a:hover {
+  background-color: #ffffff;
+}
+
+/* Contact Button */
+button {
+  width: 140px;
+  padding: 9px 12px;
+  border: none;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #263746;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #dcecf7;
+}
+
+/* Keyboard Accessibility */
+.links a:focus-visible,
+button:focus-visible {
+  outline: 3px solid #ffffff;
+  outline-offset: 3px;
+}
