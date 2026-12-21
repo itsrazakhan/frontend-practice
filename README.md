@@ -21,14 +21,13 @@ Each challenge is organized in its own folder to keep the code clean, organized,
 ```text
 frontend-practice/
 │
-├── README.md
-├── LICENSE
 ├── responsive-header/
 │   ├── index.html
 │   ├── style.css
 │   └── script.js
 │
-└── README.md
+├── README.md
+└── LICENSE
 ```
 
 _More challenges and projects will be added as I progress._
