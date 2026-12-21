@@ -24,7 +24,8 @@ frontend-practice/
 ├── responsive-header/
 │   ├── index.html
 │   ├── style.css
-│   └── script.js
+|   ├── script.js
+│   └── README.md
 │
 ├── README.md
 └── LICENSE
