@@ -1,0 +1,88 @@
+# Frontend Practice
+
+A collection of frontend development challenges and practical projects built with HTML, CSS, and JavaScript. Focused on improving UI development, responsive design, and JavaScript skills through hands-on practice.
+
+## About
+
+This repository contains my frontend development practice, including individual UI components, layout challenges, responsive designs, and interactive projects.
+
+Each challenge is organized in its own folder to keep the code clean, organized, and easy to explore.
+
+## Technologies
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js"
+       alt="HTML, CSS, JavaScript"
+       height="50">
+</p>
+
+## Repository Structure
+
+```text
+frontend-practice/
+│
+├── README.md
+├── LICENSE
+├── responsive-header/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+└── README.md
+```
+
+_More challenges and projects will be added as I progress._
+
+## Goals
+
+- Improve HTML structure and accessibility.
+- Build responsive layouts with CSS.
+- Strengthen JavaScript fundamentals.
+- Develop interactive UI components.
+- Write clean, maintainable code.
+- Build practical frontend development projects.
+
+## Progress
+
+<table>
+  <tr>
+    <th>#</th>
+    <th>Challenge</th>
+    <th>Live Demo</th>
+    <th>Source Code</th>
+    <th>Status</th>
+  </tr>
+  <tr>
+    <td>01</td>
+    <td>Responsive Header and Navigation</td>
+    <td>
+      <a href="https://itsrazakhan.github.io/frontend-practice/responsive-header/">View Demo</a>
+    </td>
+    <td>
+      <a href="https://github.com/itsrazakhan/frontend-practice/tree/main/responsive-header">View Code</a>
+    </td>
+    <td>Completed</td>
+  </tr>
+</table>
+
+## Getting Started
+
+1. Clone this repository:
+
+   ```bash
+   git clone https://github.com/itsrazakhan/frontend-practice.git
+   ```
+
+2. Open the repository in VS Code.
+3. Navigate to any challenge folder.
+4. Open its `index.html` in your browser.
+
+## Author
+
+**Raza Khan**
+
+- GitHub: [@itsrazakhan](https://github.com/itsrazakhan)
+
+---
+
+_Learning, building, and improving one challenge at a time._
