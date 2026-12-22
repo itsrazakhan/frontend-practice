@@ -11,9 +11,7 @@ Each challenge is organized in its own folder to keep the code clean, organized,
 ## Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js"
-       alt="HTML, CSS, JavaScript"
-       height="50">
+  <img src="https://skillicons.dev/icons?i=html,css,js" alt="HTML, CSS, JavaScript" height="50">
 </p>
 
 ## Repository Structure
@@ -35,11 +33,19 @@ frontend-practice/
 │   ├── script.js
 │   └── README.md
 │
+├── faq-accordion/
+│   ├── icons/
+│   │   └── chevron-down.svg
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── README.md
+│
 ├── README.md
 └── LICENSE
 ```
 
-_More challenges and projects will be added as I progress._
+*More challenges and projects will be added as I progress.*
 
 ## Goals
 
@@ -63,25 +69,24 @@ _More challenges and projects will be added as I progress._
   <tr>
     <td>01</td>
     <td>Responsive Header and Navigation</td>
-    <td>
-      <a href="https://itsrazakhan.github.io/frontend-practice/responsive-header/">View Demo</a>
-    </td>
-    <td>
-      <a href="https://github.com/itsrazakhan/frontend-practice/tree/main/responsive-header">View Code</a>
-    </td>
+    <td><a href="https://itsrazakhan.github.io/frontend-practice/responsive-header/">View Demo</a></td>
+    <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/responsive-header">View Code</a></td>
     <td>Completed</td>
   </tr>
   <tr>
-  <td>02</td>
-  <td>Profile Card</td>
-  <td>
-    <a href="https://itsrazakhan.github.io/frontend-practice/profile-card/">View Demo</a>
-  </td>
-  <td>
-    <a href="https://github.com/itsrazakhan/frontend-practice/tree/main/profile-card">View Code</a>
-  </td>
-  <td>Completed</td>
-</tr>
+    <td>02</td>
+    <td>Profile Card</td>
+    <td><a href="https://itsrazakhan.github.io/frontend-practice/profile-card/">View Demo</a></td>
+    <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/profile-card">View Code</a></td>
+    <td>Completed</td>
+  </tr>
+  <tr>
+    <td>03</td>
+    <td>FAQ Accordion</td>
+    <td><a href="https://itsrazakhan.github.io/frontend-practice/faq-accordion/">View Demo</a></td>
+    <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/faq-accordion">View Code</a></td>
+    <td>Completed</td>
+  </tr>
 </table>
 
 ## Getting Started
@@ -104,4 +109,4 @@ _More challenges and projects will be added as I progress._
 
 ---
 
-_Learning, building, and improving one challenge at a time._
+*Learning, building, and improving one challenge at a time.*
