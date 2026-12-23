@@ -40,6 +40,12 @@ frontend-practice/
 │   ├── style.css
 │   ├── script.js
 │   └── README.md
+|
+├── password-toggle/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── README.md
 │
 ├── README.md
 └── LICENSE
@@ -87,6 +93,13 @@ frontend-practice/
     <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/faq-accordion">View Code</a></td>
     <td>Completed</td>
   </tr>
+    <tr>
+    <td>04</td>
+    <td>Password Visability Toggle</td>
+    <td><a href="https://itsrazakhan.github.io/frontend-practice/password-toggle/">View Demo</a></td>
+    <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/password-toggle">View Code</a></td>
+    <td>Completed</td>
+  </tr>
 </table>
 
 ## Getting Started
@@ -99,7 +112,7 @@ frontend-practice/
 
 2. Open the repository in VS Code.
 3. Navigate to any challenge folder.
-4. Open its `index.html` in your browser.
+4. Open its `index.html` with live server.
 
 ## Author
 
