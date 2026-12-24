@@ -1,10 +1,10 @@
-# Password Visability Toggle
+# Password Visibility Toggle
 
-This is a password visibilitt toggle which changes input type to text and password when eye icon is clicked. Also eye icon is replaced by eye-off icon.
+A password visibility toggle built with HTML, CSS, and JavaScript. It switches the input type between `password` and `text` when the eye icon is clicked. The eye icon also changes to the eye-off icon.
 
-## What I learnt
+## What I Learned
 
-- HTML ```<input>```.
-- Changing input types with ```input.type``` by javaScript.
-- if/else statements.
-- DOM manipulation.
+- Working with HTML `<input>` elements.
+- Changing input types with `input.type` using JavaScript.
+- Using `if/else` statements.
+- Manipulating the DOM.
