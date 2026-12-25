@@ -56,6 +56,12 @@ frontend-practice/
 │   ├── script.js
 │   └── README.md
 │
+├── toast-notification/
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── README.md
+│
 ├── README.md
 └── LICENSE
 ```
@@ -114,6 +120,13 @@ frontend-practice/
     <td>Interactive Tabs (Claymorphism)</td>
     <td><a href="https://itsrazakhan.github.io/frontend-practice/interactive-tabs/">View Demo</a></td>
     <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/interactive-tabs">View Code</a></td>
+    <td>Completed</td>
+  </tr>
+  <tr>
+    <td>06</td>
+    <td>Toast Notification</td>
+    <td><a href="https://itsrazakhan.github.io/frontend-practice/toast-notification/">View Demo</a></td>
+    <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/toast-notification">View Code</a></td>
     <td>Completed</td>
   </tr>
 </table>
