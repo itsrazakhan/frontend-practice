@@ -42,6 +42,15 @@ frontend-practice/
 │   └── README.md
 │
 ├── password-toggle/
+│   ├── assets/
+│   │   ├── eye-off.svg
+│   │   └── eye.svg
+│   ├── index.html
+│   ├── style.css
+│   ├── script.js
+│   └── README.md
+│
+├── interactive-tabs/
 │   ├── index.html
 │   ├── style.css
 │   ├── script.js
@@ -100,6 +109,13 @@ frontend-practice/
     <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/password-toggle">View Code</a></td>
     <td>Completed</td>
   </tr>
+  <tr>
+    <td>05</td>
+    <td>Interactive Tabs (Claymorphism)</td>
+    <td><a href="https://itsrazakhan.github.io/frontend-practice/interactive-tabs/">View Demo</a></td>
+    <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/interactive-tabs">View Code</a></td>
+    <td>Completed</td>
+  </tr>
 </table>
 
 ## Getting Started
@@ -112,7 +128,7 @@ frontend-practice/
 
 2. Open the repository in VS Code.
 3. Navigate to any challenge folder.
-4. Open its `index.html` with Live Server.
+4. Open its index.html with Live Server.
 
 ## Author
 
