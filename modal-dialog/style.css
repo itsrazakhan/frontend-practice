@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  background-color: #ddd;
+}
+main {
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+}
+#btn {
+  width: 100%;
+  padding: 5px 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: rgb(133, 25, 227);
+  color: #ddd;
+  transition: 0.3s ease;
+}
+#btn:hover {
+  box-shadow: 5px 5px 10px black;
+  transform: scale(1.0145);
+}
+.dialog {
+  width: min(90%, 450px);
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 20%);
+  z-index: 2;
+}
+#close-btn {
+  position: absolute;
+  top: 7px;
+  right: 3px;
+  border: none;
+  background: transparent;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 2px;
+  border-radius: 5px;
+}
+#close-btn:hover {
+  background-color: #ddd;
+}
+#dialog-title {
+  width: 100%;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+#dialog-title:focus {
+  box-shadow: 2px 2px 3px royalblue
+}
+#dialog-title:hover {
+  border: 2px solid royalblue;
+}
+#dialog-content {
+  width: 100%;
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+#dialog-content:focus {
+  box-shadow: 2px 2px 3px royalblue
+}
+#dialog-content:hover {
+  border: 2px solid royalblue;
+}

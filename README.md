@@ -129,6 +129,13 @@ frontend-practice/
     <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main/toast-notification">View Code</a></td>
     <td>Completed</td>
   </tr>
+  <tr>
+    <td>07</td>
+    <td>Modal Dialog</td>
+    <td><a href="https://itsrazakhan.github.io/frontend-practice/modal-dialog/">View Demo</a></td>
+    <td><a href="https://github.com/itsrazakhan/frontend-practice/tree/main//modal-dialog">View Code</a></td>
+    <td>Completed</td>
+  </tr>
 </table>
 
 ## Getting Started
